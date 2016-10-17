@@ -22,7 +22,7 @@ Dessa nya krav knyts ihop med kompetensdagarna enligt följande:
 - Kompetensdag "CD med Go"; påbörja byggpipeline
 
 De olika aktiviteterna är inlagda som _issues_:
-- [Dockercontainer](https://github.com/CAG-Contactor/racing-management-system/issues/135)
+- [] [Dockercontainer](https://github.com/CAG-Contactor/racing-management-system/issues/135)
 - [Bygga bana](https://github.com/CAG-Contactor/racing-management-system/issues/134)
 - [Centraliserad loggning](https://github.com/CAG-Contactor/racing-management-system/issues/133)
 - [Bygga bandvagn](https://github.com/CAG-Contactor/racing-management-system/issues/129)
