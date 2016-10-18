@@ -9,9 +9,9 @@ I tillägg till detta ska vi implementera några nya önskade egenskaper i syste
 - Admin-gränssnitt med Angular2
 
 Vi ska även:
-- Bygga radiostyrd bandvagn med googles
-- Bygga bana
-- Få in centraliserad loggning
+- Bygga radiostyrd bandvagn med goggles.
+- Bygga bana.
+- Få in centraliserad loggning.
 - Ändra temat i UI:t, samt införa webpack och konvertera Angular-applikation till typescript.
 - Försöka förbättra bygg-pipelinen så att vi får en riktig CD-lina som dessutom ska stödja uppdatering av Raspberryn.
 - Skapa en docker-image som testgänget kan använda.
