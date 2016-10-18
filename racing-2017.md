@@ -15,6 +15,7 @@ Vi ska även:
 - Ändra temat i UI:t, samt införa webpack och konvertera Angular-applikation till typescript.
 - Försöka förbättra bygg-pipelinen så att vi får en riktig CD-lina som dessutom ska stödja uppdatering av Raspberryn.
 - Skapa en docker-image som testgänget kan använda.
+- Implementera Cucumber-tester mot klient-API:t
 
 Dessa nya krav knyts ihop med kompetensdagarna enligt följande:
 - Kompetensdag "Typescript"; konvertera till typescript (i förberedelser byter vi bygg/modulsystem till webpack)
